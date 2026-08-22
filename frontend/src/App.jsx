@@ -2,7 +2,8 @@ import React, { useEffect, useState, useCallback } from "react";
 import Sidebar from "./components/Sidebar.jsx";
 import Editor from "./components/Editor.jsx";
 
-const API = "/api/notes";
+const BASE = import.meta.env.VITE_API_BASE_URL || "";
+const API = `${BASE}/api/notes`;
 
 export default function App() {
   const [notes, setNotes] = useState([]);
